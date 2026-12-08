@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-02T09:57:55.861Z",
+  "lastUpdated": "2026-12-08T22:57:15.014Z",
   "grants": {
     "nih_sbir": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 124,
+      "daysUntil": 118,
       "openTopics": 3,
       "deadlineLabel": "Apr 5, 2027 · 3 open solicitations",
       "source": "grants.gov",
@@ -44,15 +44,15 @@
           {
             "company": "KALOCYTE, INC.",
             "title": "ErythroMer: Nanoscale BioSynthetic Red Cell Substitute",
-            "amount": 997590,
-            "year": 2024,
+            "amount": 995470,
+            "year": 2025,
             "mechanism": "R44"
           },
           {
             "company": "KALOCYTE, INC.",
             "title": "ErythroMer: Nanoscale BioSynthetic Red Cell Substitute",
-            "amount": 995470,
-            "year": 2025,
+            "amount": 997590,
+            "year": 2024,
             "mechanism": "R44"
           }
         ],
@@ -62,30 +62,18 @@
     "nsf_sbir": {
       "status": "open",
       "nextDeadline": "Oct 15, 2076",
-      "daysUntil": 18215,
+      "daysUntil": 18209,
       "openTopics": 1,
       "deadlineLabel": "Oct 15, 2076 · 1 open solicitation",
       "source": "grants.gov",
       "recentAwardCount": 25,
-      "avgAwardAmount": 791802,
+      "avgAwardAmount": 791055,
       "nsfWinners": [
-        {
-          "org": "UltraMend Inc",
-          "title": "SBIR Phase I: 3D Micropillar Scaffolds for Self-Powered Bioelectric Stimulation",
-          "amount": 305000,
-          "state": "NJ"
-        },
         {
           "org": "LAB2701 LLC",
           "title": "SBIR Phase I: Quantum Oscillator Processing Unit",
           "amount": 304526,
           "state": "OK"
-        },
-        {
-          "org": "ARINNA, INC",
-          "title": "SBIR Phase II: Scaling Power-Dense, Radiation-Tolerant Flexible Solar Panels for High-Value Markets",
-          "amount": 1216068,
-          "state": "CA"
         },
         {
           "org": "ULTROPIA CORP",
@@ -94,17 +82,29 @@
           "state": "WA"
         },
         {
-          "org": "ORION WAVE TECHNOLOGY CORPORATION",
-          "title": "SBIR Phase I: Analog Neural Networks Enabled by Tunable Apertures",
-          "amount": 304943,
-          "state": "MA"
+          "org": "UltraMend Inc",
+          "title": "SBIR Phase I: 3D Micropillar Scaffolds for Self-Powered Bioelectric Stimulation",
+          "amount": 305000,
+          "state": "NJ"
+        },
+        {
+          "org": "ARINNA, INC",
+          "title": "SBIR Phase II: Scaling Power-Dense, Radiation-Tolerant Flexible Solar Panels for High-Value Markets",
+          "amount": 1216068,
+          "state": "CA"
+        },
+        {
+          "org": "YADONAI LLC",
+          "title": "SBIR Phase I: Ultra-low volume approach to injections using a novel jet injection system",
+          "amount": 304990,
+          "state": "FL"
         }
       ]
     },
     "nih_sttr": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 124,
+      "daysUntil": 118,
       "openTopics": 1,
       "deadlineLabel": "Apr 5, 2027 · 1 open solicitation",
       "source": "grants.gov",
@@ -137,14 +137,14 @@
           {
             "company": "SIGMOVIR BIOSYSTEMS, INC.",
             "title": "Inducible HMGB1 antagonist for viral-induced acute lung injury.",
-            "amount": 62894,
+            "amount": 488080,
             "year": 2024,
             "mechanism": "R41"
           },
           {
             "company": "SIGMOVIR BIOSYSTEMS, INC.",
             "title": "Inducible HMGB1 antagonist for viral-induced acute lung injury.",
-            "amount": 488080,
+            "amount": 62894,
             "year": 2024,
             "mechanism": "R41"
           },
@@ -162,7 +162,7 @@
     "dod_sbir": {
       "status": "open",
       "nextDeadline": "Dec 14, 2026",
-      "daysUntil": 12,
+      "daysUntil": 6,
       "openTopics": 6,
       "deadlineLabel": "Dec 14, 2026 · 6 open solicitations",
       "source": "grants.gov"
@@ -170,7 +170,7 @@
     "darpa": {
       "status": "open",
       "nextDeadline": "Aug 27, 2027",
-      "daysUntil": 268,
+      "daysUntil": 262,
       "openTopics": 1,
       "deadlineLabel": "Aug 27, 2027 · 1 open solicitation",
       "source": "grants.gov"
@@ -466,6 +466,5 @@
         "https://www.alz.org/research/for_researchers/grants"
       ]
     }
-  },
-  "lastScrapedAt": "2026-12-02T11:32:10.746Z"
+  }
 }
