@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-08T22:57:15.014Z",
+  "lastUpdated": "2026-12-16T05:29:26.815Z",
   "grants": {
     "nih_sbir": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 118,
+      "daysUntil": 110,
       "openTopics": 3,
       "deadlineLabel": "Apr 5, 2027 · 3 open solicitations",
       "source": "grants.gov",
@@ -44,15 +44,15 @@
           {
             "company": "KALOCYTE, INC.",
             "title": "ErythroMer: Nanoscale BioSynthetic Red Cell Substitute",
-            "amount": 995470,
-            "year": 2025,
+            "amount": 997590,
+            "year": 2024,
             "mechanism": "R44"
           },
           {
             "company": "KALOCYTE, INC.",
             "title": "ErythroMer: Nanoscale BioSynthetic Red Cell Substitute",
-            "amount": 997590,
-            "year": 2024,
+            "amount": 995470,
+            "year": 2025,
             "mechanism": "R44"
           }
         ],
@@ -62,30 +62,24 @@
     "nsf_sbir": {
       "status": "open",
       "nextDeadline": "Oct 15, 2076",
-      "daysUntil": 18209,
+      "daysUntil": 18201,
       "openTopics": 1,
       "deadlineLabel": "Oct 15, 2076 · 1 open solicitation",
       "source": "grants.gov",
       "recentAwardCount": 25,
-      "avgAwardAmount": 791055,
+      "avgAwardAmount": 788930,
       "nsfWinners": [
         {
-          "org": "LAB2701 LLC",
-          "title": "SBIR Phase I: Quantum Oscillator Processing Unit",
-          "amount": 304526,
-          "state": "OK"
+          "org": "SEGMEDIX, CO.",
+          "title": "SBIR Phase II: SI-Powered Prostate MRI Analysis Software",
+          "amount": 1224115,
+          "state": "NY"
         },
         {
-          "org": "ULTROPIA CORP",
-          "title": "SBIR Phase II: Development of a Modular Ultrasound Transducer Array Drying System",
-          "amount": 1243571,
-          "state": "WA"
-        },
-        {
-          "org": "UltraMend Inc",
-          "title": "SBIR Phase I: 3D Micropillar Scaffolds for Self-Powered Bioelectric Stimulation",
-          "amount": 305000,
-          "state": "NJ"
+          "org": "THERACEA PHARMA LC",
+          "title": "SBIR Phase II: Development of 18F-radiotracer Kits for Assessment of Immunotherapy by Positron Emission Tomography",
+          "amount": 1248286,
+          "state": "AZ"
         },
         {
           "org": "ARINNA, INC",
@@ -94,17 +88,23 @@
           "state": "CA"
         },
         {
-          "org": "YADONAI LLC",
-          "title": "SBIR Phase I: Ultra-low volume approach to injections using a novel jet injection system",
-          "amount": 304990,
-          "state": "FL"
+          "org": "UltraMend Inc",
+          "title": "SBIR Phase I: 3D Micropillar Scaffolds for Self-Powered Bioelectric Stimulation",
+          "amount": 305000,
+          "state": "NJ"
+        },
+        {
+          "org": "LAB2701 LLC",
+          "title": "SBIR Phase I: Quantum Oscillator Processing Unit",
+          "amount": 304526,
+          "state": "OK"
         }
       ]
     },
     "nih_sttr": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 118,
+      "daysUntil": 110,
       "openTopics": 1,
       "deadlineLabel": "Apr 5, 2027 · 1 open solicitation",
       "source": "grants.gov",
@@ -161,26 +161,26 @@
     },
     "dod_sbir": {
       "status": "open",
-      "nextDeadline": "Dec 14, 2026",
-      "daysUntil": 6,
-      "openTopics": 6,
-      "deadlineLabel": "Dec 14, 2026 · 6 open solicitations",
+      "nextDeadline": "Jul 12, 2027",
+      "daysUntil": 208,
+      "openTopics": 5,
+      "deadlineLabel": "Jul 12, 2027 · 5 open solicitations",
       "source": "grants.gov"
     },
     "darpa": {
       "status": "open",
       "nextDeadline": "Aug 27, 2027",
-      "daysUntil": 262,
+      "daysUntil": 254,
       "openTopics": 1,
       "deadlineLabel": "Aug 27, 2027 · 1 open solicitation",
       "source": "grants.gov"
     },
     "doe_sbir": {
       "status": "open",
-      "nextDeadline": "Nov 20, 2026",
-      "daysUntil": 3,
+      "nextDeadline": "Jan 19, 2027",
+      "daysUntil": 34,
       "openTopics": 1,
-      "deadlineLabel": "Nov 20, 2026 · 1 open solicitation",
+      "deadlineLabel": "Jan 19, 2027 · 1 open solicitation",
       "source": "grants.gov"
     },
     "mii": {
