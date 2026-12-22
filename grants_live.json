@@ -1,17 +1,17 @@
 {
-  "lastUpdated": "2026-12-16T05:29:26.815Z",
+  "lastUpdated": "2026-12-22T18:39:01.121Z",
   "grants": {
     "nih_sbir": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 110,
+      "daysUntil": 104,
       "openTopics": 3,
       "deadlineLabel": "Apr 5, 2027 · 3 open solicitations",
       "source": "grants.gov",
-      "recentAwardCount": 38,
-      "avgAwardAmount": 765828,
+      "recentAwardCount": 40,
+      "avgAwardAmount": 742126,
       "winnerData": {
-        "totalRecentAwards": 38,
+        "totalRecentAwards": 40,
         "recentProjects": [
           {
             "company": "PEDIAMETRIX INC.",
@@ -62,18 +62,18 @@
     "nsf_sbir": {
       "status": "open",
       "nextDeadline": "Oct 15, 2076",
-      "daysUntil": 18201,
+      "daysUntil": 18195,
       "openTopics": 1,
       "deadlineLabel": "Oct 15, 2076 · 1 open solicitation",
       "source": "grants.gov",
       "recentAwardCount": 25,
-      "avgAwardAmount": 788930,
+      "avgAwardAmount": 752689,
       "nsfWinners": [
         {
-          "org": "SEGMEDIX, CO.",
-          "title": "SBIR Phase II: SI-Powered Prostate MRI Analysis Software",
-          "amount": 1224115,
-          "state": "NY"
+          "org": "UNDERLYING PATHOS LLC",
+          "title": "SBIR Phase I: Closed-Loop Neuro-Linguistic Modeling for Real-Time Error Detection and Decision-Support Under Extreme Pressure",
+          "amount": 293130,
+          "state": "CA"
         },
         {
           "org": "THERACEA PHARMA LC",
@@ -82,36 +82,36 @@
           "state": "AZ"
         },
         {
-          "org": "ARINNA, INC",
-          "title": "SBIR Phase II: Scaling Power-Dense, Radiation-Tolerant Flexible Solar Panels for High-Value Markets",
-          "amount": 1216068,
-          "state": "CA"
-        },
-        {
-          "org": "UltraMend Inc",
-          "title": "SBIR Phase I: 3D Micropillar Scaffolds for Self-Powered Bioelectric Stimulation",
-          "amount": 305000,
-          "state": "NJ"
+          "org": "SEGMEDIX, CO.",
+          "title": "SBIR Phase II: SI-Powered Prostate MRI Analysis Software",
+          "amount": 1224115,
+          "state": "NY"
         },
         {
           "org": "LAB2701 LLC",
           "title": "SBIR Phase I: Quantum Oscillator Processing Unit",
           "amount": 304526,
           "state": "OK"
+        },
+        {
+          "org": "ULTROPIA CORP",
+          "title": "SBIR Phase II: Development of a Modular Ultrasound Transducer Array Drying System",
+          "amount": 1243571,
+          "state": "WA"
         }
       ]
     },
     "nih_sttr": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 110,
+      "daysUntil": 104,
       "openTopics": 1,
       "deadlineLabel": "Apr 5, 2027 · 1 open solicitation",
       "source": "grants.gov",
-      "recentAwardCount": 12,
-      "avgAwardAmount": 291807,
+      "recentAwardCount": 10,
+      "avgAwardAmount": 288819,
       "winnerData": {
-        "totalRecentAwards": 12,
+        "totalRecentAwards": 10,
         "recentProjects": [
           {
             "company": "CHESAPEAKE GENOMIC SYSTEMS LLC",
@@ -162,7 +162,7 @@
     "dod_sbir": {
       "status": "open",
       "nextDeadline": "Jul 12, 2027",
-      "daysUntil": 208,
+      "daysUntil": 202,
       "openTopics": 5,
       "deadlineLabel": "Jul 12, 2027 · 5 open solicitations",
       "source": "grants.gov"
@@ -170,7 +170,7 @@
     "darpa": {
       "status": "open",
       "nextDeadline": "Aug 27, 2027",
-      "daysUntil": 254,
+      "daysUntil": 248,
       "openTopics": 1,
       "deadlineLabel": "Aug 27, 2027 · 1 open solicitation",
       "source": "grants.gov"
@@ -178,7 +178,7 @@
     "doe_sbir": {
       "status": "open",
       "nextDeadline": "Jan 19, 2027",
-      "daysUntil": 34,
+      "daysUntil": 28,
       "openTopics": 1,
       "deadlineLabel": "Jan 19, 2027 · 1 open solicitation",
       "source": "grants.gov"
