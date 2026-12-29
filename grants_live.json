@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-12-22T18:39:01.121Z",
+  "lastUpdated": "2026-12-29T19:31:11.583Z",
   "grants": {
     "nih_sbir": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 104,
+      "daysUntil": 97,
       "openTopics": 3,
       "deadlineLabel": "Apr 5, 2027 · 3 open solicitations",
       "source": "grants.gov",
@@ -62,13 +62,19 @@
     "nsf_sbir": {
       "status": "open",
       "nextDeadline": "Oct 15, 2076",
-      "daysUntil": 18195,
+      "daysUntil": 18188,
       "openTopics": 1,
       "deadlineLabel": "Oct 15, 2076 · 1 open solicitation",
       "source": "grants.gov",
       "recentAwardCount": 25,
-      "avgAwardAmount": 752689,
+      "avgAwardAmount": 714889,
       "nsfWinners": [
+        {
+          "org": "HAPTYCH CORP.",
+          "title": "SBIR Phase I: Rendering Tactile Primitives to Reverse Engineer Touch",
+          "amount": 305000,
+          "state": "CA"
+        },
         {
           "org": "UNDERLYING PATHOS LLC",
           "title": "SBIR Phase I: Closed-Loop Neuro-Linguistic Modeling for Real-Time Error Detection and Decision-Support Under Extreme Pressure",
@@ -92,19 +98,13 @@
           "title": "SBIR Phase I: Quantum Oscillator Processing Unit",
           "amount": 304526,
           "state": "OK"
-        },
-        {
-          "org": "ULTROPIA CORP",
-          "title": "SBIR Phase II: Development of a Modular Ultrasound Transducer Array Drying System",
-          "amount": 1243571,
-          "state": "WA"
         }
       ]
     },
     "nih_sttr": {
       "status": "open",
       "nextDeadline": "Apr 5, 2027",
-      "daysUntil": 104,
+      "daysUntil": 97,
       "openTopics": 1,
       "deadlineLabel": "Apr 5, 2027 · 1 open solicitation",
       "source": "grants.gov",
@@ -162,7 +162,7 @@
     "dod_sbir": {
       "status": "open",
       "nextDeadline": "Jul 12, 2027",
-      "daysUntil": 202,
+      "daysUntil": 195,
       "openTopics": 5,
       "deadlineLabel": "Jul 12, 2027 · 5 open solicitations",
       "source": "grants.gov"
@@ -170,7 +170,7 @@
     "darpa": {
       "status": "open",
       "nextDeadline": "Aug 27, 2027",
-      "daysUntil": 248,
+      "daysUntil": 241,
       "openTopics": 1,
       "deadlineLabel": "Aug 27, 2027 · 1 open solicitation",
       "source": "grants.gov"
@@ -178,7 +178,7 @@
     "doe_sbir": {
       "status": "open",
       "nextDeadline": "Jan 19, 2027",
-      "daysUntil": 28,
+      "daysUntil": 21,
       "openTopics": 1,
       "deadlineLabel": "Jan 19, 2027 · 1 open solicitation",
       "source": "grants.gov"
