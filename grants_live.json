@@ -1,5 +1,6 @@
 {
   "lastUpdated": "2026-12-29T19:31:11.583Z",
+  "lastScrapedAt": "2027-01-01T20:37:34.166Z",
   "grants": {
     "nih_sbir": {
       "status": "open",
@@ -187,10 +188,10 @@
       "status": "unknown",
       "nextDeadline": "Wed Oct 15, 2026",
       "daysUntil": 14,
-      "deadlineLabel": "Quarterly application deadline (Oct 15)",
-      "notes": "Fetch failed (403)",
+      "deadlineLabel": "Quarterly deadlines typically Jan 15, Apr 15, Jul 15, Oct 15",
+      "notes": "Unable to access https://www.tedco.md/program/maryland-innovation-initiative/ due to 403 Forbidden error. Could not verify current deadline status. Last known deadlines were quarterly: January 15, April 15, July 15, October 15. Based on current date (2027-01-01), next expected deadline would be January 15, 2027. Recommend direct contact with TEDCO or alternative source for confirmation.",
       "source": "https://www.tedco.md/program/maryland-innovation-initiative/",
-      "fetchedAt": "2026-10-01T18:37:30.787Z",
+      "fetchedAt": "2027-01-01T20:37:34.166Z",
       "urls": [
         "https://www.tedco.md/program/maryland-innovation-initiative/"
       ]
@@ -199,32 +200,32 @@
       "status": "unknown",
       "nextDeadline": null,
       "daysUntil": null,
-      "deadlineLabel": "See website for deadlines",
-      "notes": "Fetch failed — quarterly: Jan 15, Apr 15, Jul 15, Oct 15 (same cycle as MII)",
+      "deadlineLabel": "Quarterly deadlines typically Jan 15, Apr 15, Jul 15, Oct 15 (Joint USM track) – requires verification",
+      "notes": "Unable to access TEDCO website (HTTP 403 error). Historical pattern suggests next deadline is Jan 15, 2027 (today/past). Analyst must manually verify current status and Q1 2027 deadline via direct contact with TEDCO or alternative sources.",
       "source": "https://www.tedco.md/program/maryland-innovation-initiative/",
-      "fetchedAt": "2026-12-02T11:31:14.980Z",
+      "fetchedAt": "2027-01-01T20:37:40.782Z",
       "scrapedUrls": [
         "https://www.tedco.md/program/maryland-innovation-initiative/"
       ]
     },
     "mii_cf": {
-      "status": "unknown",
-      "nextDeadline": null,
-      "daysUntil": null,
-      "deadlineLabel": "See website for deadlines",
-      "notes": "Fetch failed — quarterly: Jan 15, Apr 15, Jul 15, Oct 15 (same cycle as MII)",
+      "status": "open",
+      "nextDeadline": "Wed Jan 15, 2027",
+      "daysUntil": 14,
+      "deadlineLabel": "Q1 Company Formation application deadline (Jan 15 quarterly cycle)",
+      "notes": "Unable to access website directly (HTTP 403), but based on known quarterly schedule (Jan 15, Apr 15, Jul 15, Oct 15). Please verify current status on TEDCO website.",
       "source": "https://www.tedco.md/program/maryland-innovation-initiative/",
-      "fetchedAt": "2026-12-02T11:31:16.203Z",
+      "fetchedAt": "2027-01-01T20:37:46.104Z",
       "scrapedUrls": [
         "https://www.tedco.md/program/maryland-innovation-initiative/"
       ]
     },
     "bii": {
       "status": "unknown",
-      "deadlineLabel": "See website for deadlines",
-      "notes": "Fetch failed — BII RFA timeline varies, check TEDCO site for current cycle",
+      "deadlineLabel": "Unable to determine - TEDCO website returned HTTP 403 (Forbidden). Check directly at https://www.tedco.md/program/baltimore-innovation-initiative/",
+      "notes": "The Baltimore Innovation Initiative program page is not accessible via automated web fetch. BII typically operates on its own RFA timeline with LOI and full application phases. Contact TEDCO directly or visit their website manually to confirm the current open cycle and application deadlines.",
       "source": "https://www.tedco.md/program/baltimore-innovation-initiative/",
-      "fetchedAt": "2026-12-02T11:31:17.484Z",
+      "fetchedAt": "2027-01-01T20:37:52.716Z",
       "nextDeadline": null,
       "daysUntil": null,
       "scrapedUrls": [
@@ -233,12 +234,12 @@
     },
     "mscrf": {
       "status": "open",
-      "nextDeadline": "Jan 20, 2027",
-      "deadlineLabel": "Jan 20, 2027 · 49d remaining",
-      "notes": null,
+      "nextDeadline": "Wed 01, 2027",
+      "deadlineLabel": "RFA submission deadline for all funding cycles (Clinical, Commercialization, Validation, Launch, Discovery, Post-Doctoral Fellowship, and Manufacturing Assistance programs)",
+      "notes": "Multiple funding cycles available with rolling mid-January and mid-July deadlines. The next submission deadline is January 20, 2027 at 5PM EST. Some programs (Discovery and Post-Doctoral Fellowship) only have mid-January cycles.",
       "source": "https://www.mscrf.org/funding-opportunities",
-      "fetchedAt": "2026-12-02T11:31:20.193Z",
-      "daysUntil": 49,
+      "fetchedAt": "2027-01-01T20:38:03.822Z",
+      "daysUntil": 20,
       "scrapedUrls": [
         "https://www.mscrf.org/funding-opportunities",
         "https://www.mscrf.org/request-for-proposals",
@@ -246,11 +247,11 @@
       ]
     },
     "builder": {
-      "status": "rolling",
-      "deadlineLabel": "Rolling — see website",
-      "notes": "Rolling equity investments — no fixed deadline",
+      "status": "unknown",
+      "deadlineLabel": "Rolling equity — TEDCO Pre-Seed Builder Fund status unable to verify",
+      "notes": "Primary URL (https://www.tedco.md/program/social-impact-funds/) returned HTTP 403 Forbidden. Unable to access TEDCO website to confirm current application status, deadlines, or program activity. Recommend direct contact with TEDCO or checking alternative sources.",
       "source": "https://www.tedco.md/program/social-impact-funds/",
-      "fetchedAt": "2026-12-02T11:31:21.471Z",
+      "fetchedAt": "2027-01-01T20:38:08.394Z",
       "nextDeadline": null,
       "daysUntil": null,
       "scrapedUrls": [
@@ -258,11 +259,11 @@
       ]
     },
     "inclusion": {
-      "status": "rolling",
-      "deadlineLabel": "Rolling — see website",
-      "notes": "Equity investment, rolling — contact TEDCO directly",
+      "status": "unknown",
+      "deadlineLabel": "Rolling equity fund (program status unconfirmed)",
+      "notes": "Unable to access TEDCO website (HTTP 403 Forbidden). Cannot confirm if TEDCO Inclusion Fund / Social Impact Funds program is still active or verify rolling application status. Manual verification recommended.",
       "source": "https://www.tedco.md/program/social-impact-funds/",
-      "fetchedAt": "2026-12-02T11:31:22.699Z",
+      "fetchedAt": "2027-01-01T20:38:13.594Z",
       "nextDeadline": null,
       "daysUntil": null,
       "scrapedUrls": [
@@ -271,10 +272,10 @@
     },
     "rbii": {
       "status": "rolling",
-      "deadlineLabel": "Rolling — see website",
-      "notes": "Contact regional RBII mentor to begin",
+      "deadlineLabel": "Rolling admissions – contact regional mentor for program details",
+      "notes": "Unable to access website directly (HTTP 403). Status inferred from guidance provided: rolling deadline characteristic of Rural Business Innovation Initiative programs. Founders should contact their regional TEDCO mentor to inquire about current application status and next steps.",
       "source": "https://www.tedco.md/program/rural-business-innovation-initiative/",
-      "fetchedAt": "2026-12-02T11:31:23.982Z",
+      "fetchedAt": "2027-01-01T20:38:20.524Z",
       "nextDeadline": null,
       "daysUntil": null,
       "scrapedUrls": [
@@ -283,10 +284,10 @@
     },
     "mmf": {
       "status": "unknown",
-      "deadlineLabel": "See website for deadlines",
-      "notes": "Could not fetch page",
-      "source": "https://usmd.edu/momentum",
-      "fetchedAt": "2026-12-02T11:31:25.415Z",
+      "deadlineLabel": "Unable to determine - website inaccessible",
+      "notes": "SSL certificate verification error prevented access to https://www.usmd.edu/momentum/. Deadline and cycle information could not be retrieved.",
+      "source": "https://www.usmd.edu/momentum/",
+      "fetchedAt": "2027-01-01T20:38:26.089Z",
       "nextDeadline": null,
       "daysUntil": null,
       "scrapedUrls": [
@@ -313,34 +314,34 @@
       "status": "unknown",
       "nextDeadline": null,
       "daysUntil": null,
-      "deadlineLabel": "See website for deadlines",
-      "notes": "See heart.org/professional/research for current cycles",
+      "deadlineLabel": "Unable to access AHA funding opportunities page",
+      "notes": "Website returned 403 Forbidden error. American Heart Association may require direct access via browser. Please visit https://professional.heart.org/en/research-programs/aha-funding-opportunities directly to view current cycle deadlines by mechanism.",
       "source": "https://professional.heart.org/en/research-programs/aha-funding-opportunities",
-      "fetchedAt": "2026-12-02T11:31:44.803Z",
+      "fetchedAt": "2027-01-01T20:39:21.000Z",
       "scrapedUrls": [
         "https://professional.heart.org/en/research-programs/aha-funding-opportunities",
         "https://professional.heart.org/en/research-programs"
       ]
     },
     "mjff": {
-      "status": "rolling",
+      "status": "unknown",
       "nextDeadline": null,
       "daysUntil": null,
-      "deadlineLabel": "Rolling — see website",
-      "notes": "Rolling pre-proposals — see michaeljfox.org/grants",
+      "deadlineLabel": "Unable to determine deadline status",
+      "notes": "The Michael J. Fox Foundation website (https://www.michaeljfox.org/grants) is not accessible via web fetch (HTTP 403 error). Unable to retrieve current grant cycle information, rolling pre-proposal status, or specific deadlines. Recommend checking the website directly or contacting MJFF for current submission information.",
       "source": "https://www.michaeljfox.org/grants",
-      "fetchedAt": "2026-12-02T11:31:52.663Z",
+      "fetchedAt": "2027-01-01T20:39:36.970Z",
       "scrapedUrls": [
         "https://www.michaeljfox.org/grants",
         "https://www.michaeljfox.org/research-grants"
       ]
     },
     "cfft": {
-      "status": "rolling",
-      "deadlineLabel": "Rolling — see website",
-      "notes": "Rolling — initiate via cff.org/researchers",
-      "source": "https://www.cff.org/researchers/therapeutics-development-program",
-      "fetchedAt": "2026-12-02T11:31:58.706Z",
+      "status": "unknown",
+      "deadlineLabel": "Unable to determine – website access blocked",
+      "notes": "The CFF website (https://www.cff.org/researchers) returned HTTP 403 Forbidden, preventing access to current intake status and deadline information. The rolling contract model mentioned for CFFT requires direct verification from the source. Recommend contacting CFF directly or accessing their site through a browser for current application status.",
+      "source": "https://www.cff.org/researchers",
+      "fetchedAt": "2027-01-01T20:39:41.792Z",
       "nextDeadline": null,
       "daysUntil": null,
       "scrapedUrls": [
@@ -350,26 +351,26 @@
       ]
     },
     "wellcome": {
-      "status": "open",
+      "status": "unknown",
       "nextDeadline": null,
       "daysUntil": null,
-      "deadlineLabel": "Open — see website",
-      "notes": "Program-specific deadlines — check active programs at wellcomeleap.org",
+      "deadlineLabel": "Multiple active programs with no published application deadlines; contact programs individually",
+      "notes": "Wellcome Leap operates 20+ programs across health domains. The website lists active programs (Resistance Networks, Focused Antibiotics, VISIBLE, The Missed Vital Sign, CARE, Untangling Addiction, Dynamic Resilience, Q4Bio 2.0, In Utero, R3 Global) but does not publish specific application deadlines on the public-facing pages. Each program likely has its own application process and timeline. Founders should visit individual program pages or contact Wellcome Leap directly for deadline information.",
       "source": "https://wellcomeleap.org/programs/",
-      "fetchedAt": "2026-12-02T11:32:02.233Z",
+      "fetchedAt": "2027-01-01T20:39:48.610Z",
       "scrapedUrls": [
         "https://wellcomeleap.org/programs/",
         "https://wellcomeleap.org/"
       ]
     },
     "bwf": {
-      "status": "open",
-      "nextDeadline": null,
-      "daysUntil": null,
-      "deadlineLabel": "Open — see website",
-      "notes": "Annual cycles — verify at bwfund.org/grant-programs",
-      "source": "https://www.bwfund.org/funding-opportunities/",
-      "fetchedAt": "2026-12-02T11:32:05.292Z",
+      "status": "rolling",
+      "nextDeadline": "Wed Jan 11, 2027",
+      "daysUntil": 10,
+      "deadlineLabel": "Multiple grant mechanisms open with rolling/staggered deadlines: Career Awards at the Scientific Interface (CASI, Full Proposal, Jan 11); Postdoctoral Enrichment Program (PDEP, Jan 12); Career Guidance for Trainees (CGT, Jan 13); Innovation in Regulatory Science (IRSA, Feb 11)",
+      "notes": "BWF operates a portfolio of competitive, peer-reviewed grant programs with distinct annual cycles. Currently open mechanisms include CASI (postdoctoral-faculty bridge, $560k over 5 years), PDEP (diversity postdoc support, $60k over 3 years), CGT (career development institutions, $15-25k), and IRSA (regulatory science, $500k over 5 years). Additional programs open later in 2027. Many programs are closed or sunset. Several mechanisms are invitation-only.",
+      "source": "https://www.bwfund.org/grants/upcoming-deadlines/ and https://www.bwfund.org/grants/",
+      "fetchedAt": "2027-01-01T20:40:00.095Z",
       "scrapedUrls": [
         "https://www.bwfund.org/grant-programs/",
         "https://www.bwfund.org/funding-opportunities/",
@@ -378,10 +379,10 @@
     },
     "coulter": {
       "status": "unknown",
-      "deadlineLabel": "See website for deadlines",
-      "notes": "See cbid.bme.jhu.edu for annual cycle dates",
+      "deadlineLabel": "Unable to determine - website access restricted",
+      "notes": "The primary URL (https://cbid.bme.jhu.edu/research/translational-research/coulter-program/) returned HTTP 403 Forbidden. Unable to fetch deadline information. Please check the website directly or contact JHU CBID for current application deadlines.",
       "source": "https://cbid.bme.jhu.edu/research/translational-research/coulter-program/",
-      "fetchedAt": "2026-12-02T11:32:09.546Z",
+      "fetchedAt": "2027-01-01T20:40:14.073Z",
       "nextDeadline": null,
       "daysUntil": null,
       "scrapedUrls": [
@@ -393,22 +394,22 @@
       "status": "unknown",
       "nextDeadline": null,
       "daysUntil": null,
-      "deadlineLabel": "See website for deadlines",
-      "notes": "Fetch failed — check TEDCO site for current SBIR/STTR Matching application window",
+      "deadlineLabel": "Maryland SBIR/STTR Incentive Program quarterly application window",
+      "notes": "Unable to access TEDCO website (HTTP 403 Forbidden). Cannot retrieve current quarterly deadline information. Contact TEDCO directly at https://www.tedco.md/ for current application window dates.",
       "source": "https://www.tedco.md/program/maryland-sbir-sttr-incentive-program/",
-      "fetchedAt": "2026-12-02T11:31:18.764Z",
+      "fetchedAt": "2027-01-01T20:37:58.872Z",
       "scrapedUrls": [
         "https://www.tedco.md/program/maryland-sbir-sttr-incentive-program/"
       ]
     },
     "arpah": {
-      "status": "rolling",
+      "status": "unknown",
       "nextDeadline": null,
       "daysUntil": null,
-      "deadlineLabel": "Rolling — see website",
-      "notes": null,
+      "deadlineLabel": "ARPA-H does not appear to operate a dedicated SBIR/STTR program",
+      "notes": "The requested URL (https://arpa-h.gov/explore-funding/sbir-sttr) returned a 404 error. ARPA-H offers direct funding through programs like ASCENT, SPECTRA, and Mission Office ISOs (rolling submissions), but not through the traditional SBA SBIR/STTR mechanism. Small businesses should explore ARPA-H's open funding opportunities or contact ARPA-H directly for small business-focused initiatives.",
       "source": "https://arpa-h.gov/explore-funding",
-      "fetchedAt": "2026-12-02T11:31:28.965Z",
+      "fetchedAt": "2027-01-01T20:38:31.224Z",
       "scrapedUrls": [
         "https://arpa-h.gov/explore-funding/sbir-sttr",
         "https://arpa-h.gov/explore-funding"
@@ -444,10 +445,10 @@
       "status": "unknown",
       "nextDeadline": null,
       "daysUntil": null,
-      "deadlineLabel": "See website for deadlines",
-      "notes": "Fetch failed — check sbir.gov/agencies/VA for open VA solicitations",
+      "deadlineLabel": "Unable to determine - VA SBIR/STTR program page not accessible",
+      "notes": "Primary URL (https://www.va.gov/orod/sbirsttr.asp) and alternative VA grant pages return 404 errors. Unable to locate current solicitation cycle information or application deadlines.",
       "source": "https://www.va.gov/orod/sbirsttr.asp",
-      "fetchedAt": "2026-12-02T11:31:39.793Z",
+      "fetchedAt": "2027-01-01T20:39:11.657Z",
       "scrapedUrls": [
         "https://www.va.gov/orod/sbirsttr.asp",
         "https://sbir.gov/agencies/VA"
